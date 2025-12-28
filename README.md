@@ -19,7 +19,7 @@
 - [cite_start]**Contact:** Integrated links for Email and LinkedIn[cite: 9].
 
 ## 📂 How to Run
-1. Clone the repository: `git clone [Your Repository Link]`
+1. Clone the repository: `git clone https://github.com/akhishabonifas123/My-Portfolio`
 2. Open `index.html` in any modern web browser.
 3. (Optional) Open in **VS Code** and use the **Live Server** extension to view real-time changes.
 
